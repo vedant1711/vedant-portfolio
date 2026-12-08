@@ -148,7 +148,7 @@ export default function ResumeViewer() {
             src={current.preview}
             alt={`${profile.name} resume, ${current.label} version`}
             width={1428}
-            height={2021}
+            height={1849}
             onDoubleClick={() => applyZoom(zoomed ? 1 : 2)}
             style={{ width: `${zoom * 100}%`, maxWidth: "none" }}
             className={`block h-auto select-none ${zoomed ? "cursor-grab" : "cursor-zoom-in"}`}
